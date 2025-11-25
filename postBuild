@@ -1,0 +1,7 @@
+#!/bin/bash
+
+set -e
+
+cat functions.txt >> ~/.bashrc
+
+rm -f environment.yml README.md postBuild
